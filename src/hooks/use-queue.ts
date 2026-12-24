@@ -414,7 +414,7 @@ export const DAYS_OF_WEEK_SHORT = [
  */
 export function formatQueueSlot(slot: QueueSlot): string {
   const day = DAYS_OF_WEEK[slot.dayOfWeek];
-  return `${day} at ${slot.time}`;
+  return `${day} at ${getSlotTime(slot)}`;
 }
 
 // Re-export timezone utilities from lib for convenience
